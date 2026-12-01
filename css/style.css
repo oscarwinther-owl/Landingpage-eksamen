@@ -40,6 +40,20 @@ p{
     font-style: normal;
 }
 
+body
+{
+background-color: #211F1F;
+}
+
+h3{
+    font-size: 30px;
+    color: white;
+    font-family: 'Michroma';
+    line-height: 100%;
+    margin-bottom: 20px;
+}
+
+
 
 
 
@@ -125,6 +139,17 @@ padding: 0 30px 0 0;
     align-items: center;
     gap:12px;
     list-style: none;
+}
+
+
+
+
+header {
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+    background:transparent;
+    top: 0px;
 }
 /* ================= Herosektion ================= */
 
@@ -240,6 +265,8 @@ background-image: radial-gradient(circle, rgb(255, 255, 255) 2%, transparent 70%
 
 
 
+
+
 /* Wrapper der holder styr på placeringen af overlayet */
 .cta-wrapper {
     position: relative;
@@ -248,8 +275,8 @@ background-image: radial-gradient(circle, rgb(255, 255, 255) 2%, transparent 70%
 /* Overlay-boksen (skjult fra start) */
 .farve-overlay {
     position: absolute;
-    top: 67%; /* Placerer boksen lige under Buy Now-knappen */
-    left: 13%;
+    top: 73%; /* Placerer boksen lige under Buy Now-knappen */
+    left: 7%;
     width: 450px;
     background-color: #5B5858;
     border-radius: 24px;
@@ -327,73 +354,100 @@ padding: 5%;
 
 
 
-
-.products
-{
-    margin:50px 100px 0px 100px;
-    background: linear-gradient(
-        120deg,
-        #555,
-        #292626
-    );
-    border-radius: 30px;
-    display:flex;
-    /* margin-right:6%;  */
-}
-.product-cards img {
-    width: 30%;
-    height: auto;
-    padding: 1%;
-    border-radius: 12%;
+.farve-kort {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  background-color: #0E0E0E;
+  border-radius: 24px;
+  padding: 48px 64px;
+  transition: background-color 0.4s ease;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
-h3{
+.farve-knap-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 6px;
+  border-radius: 999px;
+  margin-top: 24px;
+}
+
+.farve-knap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: #a0a0a0;
+  padding: 8px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.7s ease;
+}
+
+/* Kun hvid border når knappen er aktiv */
+.farve-knap.active {
+  background: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* Den lille runde farvecirkel med hvid kant */
+.farve-cirkel {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.farve-cirkel.sort {
+  background-color: #1C1C1C;
+}
+
+.farve-cirkel.graa {
+  background-color: #6B6B6B;
+}
+
+.farve-cirkel.groen {
+  background-color: #1F4D35;
+}
+
+.farve-ur-billede img {
+  width: 100%;
+  max-width: 340px;
+  display: block;
+  margin: 0 auto;
+}
+
+h2.farve-overskrift {
+    max-width: 300px;
     font-size: 30px;
-    color: white;
-    font-family: 'Michroma';
-    line-height: 100%;
-    margin-bottom: 20px;
+    line-height: 106%;
 }
 
-.farve-tekst h3 {
-  margin: 0 0 40px;
-  font-size: 36px;
-  font-weight: 400;
-  line-height: 1;
-  letter-spacing: -1px;
-}
-
-.farvevalg {
-    width: fit-content;
-    padding: 20px 34px;
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    border: 3px solid #7d797a;
-    border-radius: 56px;
-    margin-top: 19px;
-}
-  .product-cards {
-    display: flex;
-    flex-direction: row;
-    align-content: center;
-    justify-content: flex-end;
-    align-items: center;
-}
- article {
-    margin: 0 0 0 2%;
+.farve-info {
     display: flex;
     flex-direction: column;
-    align-content: center;
-    justify-content: center;
-    align-items: flex-start;
+    gap: 8px;
 }
+
+
+
 
 
 
 
 
 /* ====== Knapper til tekst under producter ======= */
+
+
 
 
 
@@ -702,7 +756,7 @@ cursor: pointer;
 {
     position: absolute;
     left: 17%;
-    top: 425%;
+    top: 441%;
 }
 
 
@@ -981,79 +1035,50 @@ font-size: 23px;
 
 /* <!-- ================= Footer ================= --> */
 
-.footer{
-    width: 100%;
-    box-sizing: border-box;
+.footer-logo
+{
+    width: 15%;
+    margin-top: 2%;
 }
-
-.footer-logo img {
-  height: 63px;
-  width: 160px;
-}
-
-.footer-kolonne1{
-    display:flex; 
+.footer
+{
+    display: flex;
     flex-direction: row;
+    gap:64px;
     justify-content: center;
-    align-items: center;
-    gap: 45px; 
+    margin: 2% 0 4% 0;
+    
+}
+.footer-kolonne
+{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    color: #ffffff;
 }
 
-.footer-kolonne2{
-    display:flex; 
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 45px; 
+#special-kolonne
+{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
 }
 
-.footer-kolonne3{
-    display:flex; 
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 45px; 
+.footer-overskrift
+{
+    color: white;
+    font-weight: 700;
 }
 
-.footer-kolonne4{
-    display:flex; 
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 45px; 
+.footer-tekst
+{
+    color: #d3d3d3;
+    font-weight: 400;
+    text-decoration: none;
 }
-
-.footer-kolonne5{
-    display:flex; 
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 45px; 
-}
-
-.footer-kolonne6{
-    display:flex; 
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 45px; 
-}
-
-
 
 
 /* <!-- ================= Ekstra ================= --> */
 
-body
-{
-background-color: #211F1F;
-}
 
-
-header {
-    width: 100%;
-    position: fixed;
-    z-index: 1;
-    background:transparent;
-    top: 0px;
-}

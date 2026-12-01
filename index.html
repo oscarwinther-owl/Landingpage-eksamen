@@ -67,46 +67,62 @@
 
         <section class="hero-right">
             <div id="watch-glow">
-                <img id="watch" src="img/watch.png" alt="watch">
+                <img id="watch" src="img/uret.svg" alt="watch">
             </div>
         </section>
     </section>
 
-<!-- ================= PRODUCT SHOWCASE ================= -->
+
+
+
     
-<section>
-    <div class="products">
-        <article>
-            <h3>Find din favoritfarve</h3>
-            <p>
-            Tre tidløse farver. Samme holdbarhed,<br>
-            komfort og funktionalitet. Vælg den farve,<br>
-            der passer til din hverdag.
-            </p>
+<!-- ================= PRODUCT ================= -->
 
 
-            <div class="farvevalg">  
-                <span class="farve-cirkel sort">Graphite Black</span>
-               
-                <span class="farve-cirkel graa">Titanium Grey</span>
-               
-                <span class="farve-cirkel groen">Forest Green</span>
-               
-            </div>
-        </article>
-        <div class="product-cards">
-            <img src="img/watch-black.png" alt="watch-black">
-            <img src="img/watch-grey.png" alt="watch-grey">
-            <img src="img/watch-green.png" alt="watch-green">
-        </div>
-        <!-- <h3>Graphite Black</h3>
-        <h3>Titanium Grey</h3>
-        <h3>Forest Green</h3> -->
+
+
+<section class="farve-sektion">
+  <div class="farve-kort" id="farve-kort">
+    <div class="farve-info">
+        <h2 class="farve-overskrift">Find din Favoritfarve</h2>
+        <p class="farve-beskrivelse">
+        Tre tidløse farver. Samme holdbarhed, komfort og funktionalitet. 
+        Vælg den farve, der passer til din hverdag
+        </p>
+
+        <div class="farve-knap-bar">
+            <button class="farve-knap active" data-index="0">
+                <span class="farve-cirkel sort"></span>
+                <span>Graphite Black</span>
+            </button>
+
+            <button class="farve-knap" data-index="1">
+                <span class="farve-cirkel graa"></span>
+                <span>Titanium Grey</span>
+            </button>
+
+            <button class="farve-knap" data-index="2">
+                <span class="farve-cirkel groen"></span>
+                <span>Forest Green</span>
+            </button>
+      </div>
+    </div>
+
+    <div class="farve-ur-billede">
+        <img id="ur-farve-billede" src="img/uret-sort.svg" alt="Pulse Core i Graphite Black">
     </div>
 </section>
 
 
+
+
+
 <!-- ================= Funktioner ================= -->
+
+
+
+
+
 <section class="funktioner-sektion">
     <h2 id="Funktioner">Funktioner</h2>
 
@@ -202,11 +218,20 @@
         <button class="dot" aria-label="Slide 4"></button>
     </div>
 </section>
+
+
+
+
+
 <!-- ================= App ================= -->
+
+
+
+
 <section id="app-sektion">
     <div id="app-visual">
         <img id="background-logo" src="img/yellow-logo.svg">
-        <img id="app-picture" src="img/iphone-app.png" alt="app on phone">
+        <img id="app-picture" src="img/iphone-app.png">
     </div>
     <div>
         <div id="app-tekst-box">
@@ -449,72 +474,51 @@
 
 <!-- ================= Footer ================= -->
 
+
+
+<!-- Logo -->
+<a href="index.html">
+    <img src="img/logo.png" alt="pulse-logo" class="footer-logo">
+</a>
 <footer class="footer">
-    <div class="footer-indhold">
-    
-        <!-- Logo -->
-        <a href="index.html" class="footer-logo">
-            <img src="img/logo.png" alt="pulse-logo">
-        </a>
-
         <!-- Footerens kolonner -->
-        <div class="footer-kolonner">
+        <div class="footer-kolonne">
+                <p class="footer-overskrift">Shop</p>
+                <a class="footer-tekst" href="#">Ure</a>
+                <a class="footer-tekst" href="#">Pulse Core</a>
+        </div>
+        <div class="footer-kolonne">
+                <p class="footer-overskrift">Konto</p>
+                <a class="footer-tekst" href="#">Administrer din Pulse konto</a>
+                <a class="footer-tekst"  href="#">Pulse Athletics konto</a>
+                <a class="footer-tekst"  href="#">Skift adgangskode</a>
+        </div>
+        <div class="footer-kolonne">
+                <p class="footer-overskrift">Til erhvervslivet</p>
+                <a class="footer-tekst"  href="#">Pulse Athletics & erhvervslivet</a>
+                <a class="footer-tekst"  href="#">Køb til din virksomhed</a>
+                <a class="footer-tekst"  href="#">Samarbejder</a>
+                <a class="footer-tekst"  href="#">Rabataftaler</a>
+        </div>
+        <div id="special-kolonne">
             <div class="footer-kolonne">
-                <h3>Shop</h3>
-                <a href="#">Ure</a>
-                <a href="#">Pulse Core</a>
-
+                <p class="footer-overskrift">Til sport & fritid</p>
+                <a class="footer-tekst"  href="#">Køb til sport & fritid</a>
+            </div>
+            <div class="footer-kolonne">
+                <p class="footer-overskrift">Pulse Athletics værdier</p>
+                <a class="footer-tekst"  href="#">Tilgængelighed</a>
+                <a class="footer-tekst"  href="#">Anonymitet</a>
             </div>
         </div>
-        <div class="footer-kolonne1">
-            <h3>Kolonne</h3>
-            <a href="#">Administrer din Pulse konto</a>
-            <a href="#">Pulse Athletics konto</a>
-            <a href="#">Skift adgangskode</a>
-        </div>
-        <div class="footer-kolonne2">
-            <h3>Til Erhvervslivet</h3>
-            <a href="#">Pulse Athletics og Erhvervslivet</a>
-            <a href="#">Køb til din virksomhed</a>
-            <a href="#">Samarbejder</a>
-            <a href="#">Rabataftaler</a>
-        </div>
-        <div class="footer-kolonne3">
-            <h3>Til sport og Fritid</h3>
-            <a href="#">Køb til sport og fritid</a>
-        </div>
-        <div class="footer-kolonne4">
-            <h3>Pulse Athletics værdier</h3>
-            <a href="#">Tilgængelighed</a>
-            <a href="#">Anonymitet</a>
-        </div>
-        <div class="footer-kolonne5">
-            <h3>Om Pulse Athletics</h3>
-            <a href="#">Nyheder</a>
-            <a href="#">Ledelse</a>
-            <a href="#">Karriaremuligheder</a>
-            <a href="#">Garanti</a>
-            <a href="#">Kontakt Pulse Athletics</a>
-        </div>
-        <div class="footer-kolonne6">
-            <h3>Følg os her</h3>
-            <a href="#" aria-label="Facebook">
-                <span class="socialt-ikon facebook">f</span>
-                Facebook
-            </a>
-            <a href="#" aria-label="Instagram">
-                <span class="socialt-ikon instagram">◎</span>
-                Instagram
-            </a>
-            <a href="#" aria-label="LinkedIn">
-                <span class="socialt-ikon linkedin">in</span>
-                LinkedIn
-            </a>
-        </div>
-    </div>
+        <div class="footer-kolonne">
+                <p class="footer-overskrift">Følg os her</p>
+                <a class="footer-tekst"  href="#"> <span><img src="img/fb-logo.svg" alt=""></span>Facebook</a>
+                <a class="footer-tekst"  href="#"><span><img src="img/ig-logo.svg" alt=""></span>Instagram</a>
+                <a class="footer-tekst"  href="#"><span><img src="img/in-logo.svg" alt=""></span>LinkedIn</a>
 </footer>
 
-
+<script src="js/data.js"></script>
 <script src="js/script.js"></script>
 </body>
 

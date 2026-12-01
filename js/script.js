@@ -67,4 +67,31 @@ document.addEventListener('click', (event) => {
 
 
 
-// Den valgte farve flyver op i kurven animation
+
+
+
+// Skift farve på uret og visuel feedback på valgt farve - produkt afsnittet
+
+const farveKort = document.getElementById("farve-kort");
+const urBillede = document.getElementById("ur-farve-billede");
+const farveKnapper = document.querySelectorAll(".farve-knap");
+
+function vaelgFarve(index) {
+  const valgt = urFarver[index];
+
+  // Opdater baggrundsfarve og billede
+  farveKort.style.backgroundColor = valgt.baggrundsfarve;
+  urBillede.src = valgt.billede;
+
+  // Flyt .active-klassen til den klikkede knap
+  farveKnapper.forEach((knap, i) => {
+    knap.classList.toggle("active", i === index);
+  });
+}
+
+farveKnapper.forEach((knap) => {
+  knap.addEventListener("click", () => {
+    const index = Number(knap.dataset.index);
+    vaelgFarve(index);
+  });
+});
