@@ -993,13 +993,13 @@ h6
     gap: 24px;
 }
 
-.footer-overskrift
+.footer p
 {
     color: white;
     font-weight: 700;
 }
 
-.footer-tekst
+.footer a 
 {
     color: #d3d3d3;
     font-weight: 400;
