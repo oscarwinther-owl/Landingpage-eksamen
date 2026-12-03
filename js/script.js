@@ -13,7 +13,7 @@ let currentIndex = 0;
 
 function updateCarousel() {
     // Bredden på ét kort + 24px gap
-    const cardWidth = cards[0].offsetWidth + 24;
+    const cardWidth = cards[0].offsetWidth + 20;
     track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
 
     // Opdater den aktive prik

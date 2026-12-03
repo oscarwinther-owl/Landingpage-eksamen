@@ -15,6 +15,7 @@ box-sizing: border-box;
     --white: #ffffff;
     --light-gray: #eeeeee;
     --font-family: 'Michroma', sans-serif;
+    --font-family2: 'Inter', sans-serif;
     --font-size-small: 13px;
     --font-size-base: 16px;
     --font-size-medium: 18px;
@@ -35,7 +36,7 @@ box-sizing: border-box;
 
 p{
     color: #d3d3d3;
-    font-family: Inter;
+    font-family: var(--font-family2);
     font-size: 16px;
     font-style: normal;
 }
@@ -45,10 +46,30 @@ body
 background-color: #211F1F;
 }
 
+h1
+{
+    color: white;
+    font-family:var(--font-family);
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 51px;
+    width: 340px;
+    height: 115px;
+}
+
+h2{
+   color: white; 
+   font-family:var(--font-family);
+   font-size: 24px;
+   font-style: normal;
+   font-weight: 400;
+   line-height: normal;
+}
+
 h3{
     font-size: 30px;
     color: white;
-    font-family: 'Michroma';
+    font-family: var(--font-family);
     line-height: 100%;
     margin-bottom: 20px;
 }
@@ -58,6 +79,17 @@ h4
 color: white;
 font-family: var(--font-family);
 font-size: 140%;
+}
+
+h5
+{
+    color: #FFF;
+    font-family: var(--font-family2);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 22px; /* 146.667% */
+    letter-spacing: 0.45px;
 }
 
 
@@ -117,38 +149,31 @@ outline: 10px solid transparent;
 
 /*-----------------Top-nav---------------*/
 
-#top-nav
-{
+#top-nav {
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
 }
 
-.pulse-logo
-{
-height: 80px;
-width: 200px;
+.pulse-logo {
+    height: 80px;
+    width: 200px;
 }
 
-.top-nav-right
-{
-display: flex;
-flex-direction: row;
-gap: 20px;
-padding: 0 30px 0 0; 
+.top-nav-right {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 0 30px 0 0; 
 }
 
-.nav
-{
+.nav {
     display: flex;
     align-items: center;
     gap:12px;
     list-style: none;
 }
-
-
-
 
 header {
     width: 100%;
@@ -157,7 +182,17 @@ header {
     background:transparent;
     top: 0px;
 }
+
+
+
+
+
 /* ================= Herosektion ================= */
+
+
+
+
+
 
 .hero
 {
@@ -185,26 +220,6 @@ padding: 10% 0%;
 flex-direction: row;
 }
 
-h1
-{
-    color: white;
-    font-family:var(--font-family);
-    font-size: 64px;
-    font-weight: 400;
-    line-height: 51px;
-    width: 340px;
-    height: 115px;
-}
-
-h2{
-   color: white; 
-   font-family:var(--font-family);
-   font-size: 24px;
-   font-style: normal;
-   font-weight: 400;
-   line-height: normal;
-
-}
 
 
 .heropage-tekst
@@ -237,7 +252,7 @@ h2{
 .hero-trustpilot
 {
     color: #FFF;
-font-family: Inter;
+font-family: var(--font-family2);
 font-size: 16px;
 font-style: normal;
 font-weight: 600;
@@ -373,12 +388,12 @@ padding: 5%;
 }
 
 .farve-knap-bar {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+  display: flex;
+  align-items:baseline;
+  gap: 16px;
   background-color: rgba(0, 0, 0, 0.45);
   padding: 6px;
-  border-radius: 999px;
+  border-radius: 99px;
   margin-top: 24px;
 }
 
@@ -390,7 +405,7 @@ padding: 5%;
   border: 1px solid transparent;
   color: #a0a0a0;
   padding: 8px 10px;
-  border-radius: 999px;
+  border-radius: 99px;
   cursor: pointer;
   font-size: 14px;
   transition: color 0.7s ease;
@@ -405,8 +420,8 @@ padding: 5%;
 
 /* Den lille runde farvecirkel med hvid kant */
 .farve-cirkel {
-  width: 10px;
-  height: 10px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.75);
   display: inline-block;
@@ -445,40 +460,6 @@ h2.farve-overskrift {
 }
 
 
-
-
-
-
-
-
-/* ====== Knapper til tekst under producter ======= */
-
-
-
-
-
-.farve-cirkel.sort {
-  background-color: #181818;
-  border-radius: 100%;
-  font-size: 74%;
-  padding: 15px;
-  color: white;
-}
-.farve-cirkel.graa {
-  background-color: #7c7b7b;
-  border-radius: 100%;
-  font-size: 74%;
-  padding: 15px;
-  color: white;
-}
-
-.farve-cirkel.groen {
-  background-color: #174e36;
-  border-radius: 100%;
-  font-size: 74%;
-  padding: 15px;
-  color: white;
-}
 
 
 
@@ -543,9 +524,9 @@ h2.farve-overskrift {
     transition: transform 0.45s ease-in-out;
 }
 
-/* Hvert enkelt kort fylder 88%, så næste kort kigger frem (Peeking) */
+/* Hvert enkelt kort fylder 90%, så næste kort kigger frem (Peeking) */
 .funktioner-tekst-billede {
-    flex: 0 0 88%;
+    flex: 0 0 90%;
     margin: 0; /* Nulstiller den generelle article-margin */
     background: linear-gradient(120deg, #555, #292626);
     display: flex;
@@ -581,13 +562,13 @@ h2.farve-overskrift {
 .feature-tekst ul {
     color: #ffffff;
     margin-left: 20px;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-family2);
     line-height: 1.5;
 }
 
 .funktion-overskrift {
     color: #FFF;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-family2);
     font-size: 32px;
     font-weight: 400;
     line-height: 1.2;
@@ -596,7 +577,7 @@ h2.farve-overskrift {
 
 .funktion-beskrivelse {
     color: #FFF;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-family2);
     font-size: 16px;
     font-weight: 400;
     line-height: 1.5;
@@ -625,6 +606,10 @@ h2.farve-overskrift {
     border-radius: 10px;
     background-color: var(--white);
 }
+
+
+
+
 /* ================= App ================= */
 
 #app-sektion
@@ -689,16 +674,8 @@ h2.farve-overskrift {
     align-self: stretch;
     margin: 5% 0 0 0;
 }
-h5
-{
-    color: #FFF;
-    font-family: Inter;
-    font-size: 18px;
-    font-style: normal;
-    font-weight: 700;
-    line-height: 22px; /* 146.667% */
-    letter-spacing: 0.45px;
-}
+
+
 .app-punkter
 {
     display: flex;
@@ -737,7 +714,7 @@ font-size: 18px;
 {
 background-color: var(--secondary-conlor);
 color: #FFF;
-font-family: Michroma;
+font-family: var(--font-family);
 font-size: 20px;
 font-weight: 400;
 padding: 15px;
@@ -945,8 +922,8 @@ h6
  justify-content: center;
  align-items: center;
  color: white;
- font-family: Arial, sans-serif;
- font-size: 15px;
+ font-size: 16px;
+ font-family: var(--font-family2);
 }
 
 
