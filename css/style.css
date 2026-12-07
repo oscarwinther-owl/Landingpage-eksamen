@@ -76,9 +76,10 @@ h3{
 
 h4
 {
-color: white;
-font-family: var(--font-family);
-font-size: 140%;
+    color: white;
+    font-family: var(--font-family);
+    font-size: 33px;
+    line-height: 50%;
 }
 
 h5
@@ -88,7 +89,7 @@ h5
     font-size: 18px;
     font-style: normal;
     font-weight: 700;
-    line-height: 22px; /* 146.667% */
+    line-height: 22px;
     letter-spacing: 0.45px;
 }
 
