@@ -12,7 +12,7 @@ const dots = document.querySelectorAll('.dot');
 let currentIndex = 0;
 
 function updateCarousel() {
-    // Bredden på ét kort + 24px gap
+    // Bredden på ét kort + 20px gap
     const cardWidth = cards[0].offsetWidth + 20;
     track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
 
@@ -23,13 +23,17 @@ function updateCarousel() {
 }
 
 nextBtn.addEventListener('click', () => {
-    currentIndex = (currentIndex + 1) % cards.length;
-    updateCarousel();
+    if (currentIndex < cards.length - 1){
+        currentIndex = currentIndex + 1;
+        updateCarousel();
+    }
 });
 
 prevBtn.addEventListener('click', () => {
-    currentIndex = (currentIndex - 1 + cards.length) % cards.length;
-    updateCarousel();
+    if (currentIndex > 0) {
+        currentIndex = currentIndex -1;
+        updateCarousel();
+    }
 });
 
 dots.forEach((dot, index) => {

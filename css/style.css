@@ -99,7 +99,7 @@ h5
 
 
 
-#cta-hero
+.cta
 {
 width:130px;
 height:45px;
@@ -112,35 +112,11 @@ text-align: right;
 display: flex;
 align-items: center;
 justify-content: center;
-border-color: var(--secondary-conlor);
+border: none;
 cursor: pointer;
 }
 
-#cta-topnav
-{
-width:130px;
-height:45px;
-background-color: var(--secondary-conlor);
-border-color: var(--secondary-conlor);
-border-radius: 20px;
-font-family:var(--font-family);
-font-size: 15px;
-color: white;
-display: flex;
-align-items: center;
-justify-content: center;
-cursor: pointer;
-outline: 10px solid transparent;
-}
-
-#cta-hero,
-#cta-topnav {
-    cursor: pointer;
-    transition: transform 0.2s ease, filter 0.2s ease;
-}
-
-#cta-hero:hover,
-#cta-topnav:hover {
+.cta:hover {
     transform: scale(1.04);
     filter: brightness(1.08);
 }
@@ -527,7 +503,6 @@ h2.farve-overskrift {
 /* Hvert enkelt kort fylder 90%, så næste kort kigger frem (Peeking) */
 .funktioner-tekst-billede {
     flex: 0 0 90%;
-    margin: 0; /* Nulstiller den generelle article-margin */
     background: linear-gradient(120deg, #555, #292626);
     display: flex;
     flex-direction: row;
