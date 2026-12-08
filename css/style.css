@@ -441,7 +441,7 @@ h2.farve-overskrift {
 
 
 
-/* ================= Funktioner ================= */
+/* ================= Funktioner + karrusel ================= */
 
 
 
@@ -497,7 +497,7 @@ h2.farve-overskrift {
 /* Rækken af alle 4 kort */
 .carousel-track {
     display: flex;
-    gap: 24px;
+    gap: 20px;
     transition: transform 0.45s ease-in-out;
 }
 
@@ -835,6 +835,16 @@ cursor: pointer;
     align-items: baseline;
 }
 
+#easy-connect-tekst-overskrift
+{
+    color: #FFF;
+    font-family: var(--font-family2);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 22px;
+    letter-spacing: 0.45px;
+}
 
 
 
@@ -876,12 +886,6 @@ cursor: pointer;
     max-width: 218px;
 }
 
-h6
-{
-    font-size: 20px;
-    color: black;
-}
-
 .trustpilot-beskrivende
 {
     color: black;
@@ -905,6 +909,12 @@ h6
 
 .trustpilot-stjerne {
    color: #00b67a;
+}
+
+.trustpilot-tekst p
+{
+    color: black;
+    font-size: 18px;
 }
 
 
